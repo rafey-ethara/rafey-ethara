@@ -147,9 +147,9 @@ My principles:
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-581%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-584%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-541%20hrs%2012%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-543%20hrs%2033%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.71%20million%20lines%20of%20code-blue?style=flat)
 
@@ -192,44 +192,44 @@ Sunday                   8 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    21 hrs 44 mins      █████████████░░░░░░░░░░░░   53.67 % 
-Markdown                 8 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
-TypeScript               7 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
-JavaScript               1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-HTML                     48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+Other                    23 hrs 41 mins      ███████████████░░░░░░░░░░   58.52 % 
+Markdown                 8 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
+TypeScript               5 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+JavaScript               1 hr 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+HTML                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
 
 🔥 Editors: 
-Claude Code              22 hrs 58 mins      ██████████████░░░░░░░░░░░   56.68 % 
-Chrome                   15 hrs 13 mins      █████████░░░░░░░░░░░░░░░░   37.59 % 
-Slack                    1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
-VS Code                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Claude Code              21 hrs 53 mins      ██████████████░░░░░░░░░░░   54.09 % 
+Chrome                   16 hrs 43 mins      ██████████░░░░░░░░░░░░░░░   41.31 % 
+Slack                    1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+VS Code                  31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 Terminal                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Mac                      40 hrs 31 mins      █████████████████████████   100.00 % 
+Mac                      40 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 28 mins (62.87%)
+⏱ AI Coding Time: 23 hrs 54 mins (59.08%)
 
-✍️ 15,738 lines written by AI, 8 lines written by hand (99.95% AI-written)
+✍️ 9,158 lines written by AI, 8 lines written by hand (99.91% AI-written)
 
-🔤 33,377,191 Input Tokens, 5,335,555 Output Tokens
+🔤 32,297,273 Input Tokens, 4,812,037 Output Tokens
 
-💵 $542.46 Estimated AI Cost This Week
+💵 $499.84 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 387 AI Prompts
+🧠 28 AI Sessions, 357 AI Prompts
 
-Opus                     16,749 lines        █████████████████████████   98.67 % 
-Fable                    225 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
+Opus                     10,385 lines        ████████████████████████░   97.88 % 
+Fable                    225 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📚 Verbose Prompter — average 2,297 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 0.06% of changed lines were hand-edited
+🤖 AI-Driven — 99.91% of written lines came from AI
+📚 Verbose Prompter — average 2,278 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
+🚀 High AI Trust — 0.09% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -244,7 +244,7 @@ CSS                      1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 19:54:15 UTC
+ Last Updated on 05/12/2026 01:16:50 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect with me
