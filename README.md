@@ -147,9 +147,9 @@ My principles:
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-598%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-600%20hrs%2030%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-555%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-556%20hrs%2011%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.71%20million%20lines%20of%20code-blue?style=flat)
 
@@ -192,44 +192,44 @@ Sunday                   8 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    11 hrs 28 mins      ██████████░░░░░░░░░░░░░░░   39.69 % 
-Markdown                 9 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   32.07 % 
-TypeScript               6 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
-HTML                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
-JavaScript               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+Other                    10 hrs 46 mins      ██████████░░░░░░░░░░░░░░░   39.79 % 
+Markdown                 8 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   32.40 % 
+TypeScript               6 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   23.65 % 
+HTML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
+Bash                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 🔥 Editors: 
-Chrome                   15 hrs 19 mins      █████████████░░░░░░░░░░░░   53.00 % 
-Claude Code              12 hrs 42 mins      ███████████░░░░░░░░░░░░░░   43.94 % 
-VS Code                  27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
-Slack                    22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-Terminal                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Chrome                   15 hrs 21 mins      ██████████████░░░░░░░░░░░   56.69 % 
+Claude Code              10 hrs 59 mins      ██████████░░░░░░░░░░░░░░░   40.55 % 
+VS Code                  24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Slack                    17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+Terminal                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 💻 Operating System: 
-Mac                      28 hrs 54 mins      █████████████████████████   100.00 % 
+Mac                      27 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 36 mins (50.51%)
+⏱ AI Coding Time: 12 hrs 37 mins (46.63%)
 
-✍️ 16,430 lines written by AI, 2 lines written by hand (99.99% AI-written)
+✍️ 12,988 lines written by AI, 2 lines written by hand (99.98% AI-written)
 
-🔤 16,097,861 Input Tokens, 3,168,513 Output Tokens
+🔤 14,881,230 Input Tokens, 2,878,954 Output Tokens
 
-💵 $296.89 Estimated AI Cost This Week
+💵 $271.04 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 139 AI Prompts
+🧠 16 AI Sessions, 118 AI Prompts
 
-Opus                     16,395 lines        ███████████████████████░░   92.35 % 
-Sonnet                   1,358 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
+Opus                     12,417 lines        ███████████████████████░░   90.14 % 
+Sonnet                   1,358 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.99% of written lines came from AI
-📄 Detailed Prompter — average 1,220 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.03% of changed lines were hand-edited
+🤖 AI-Driven — 99.98% of written lines came from AI
+📄 Detailed Prompter — average 1,357 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.04% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -244,7 +244,7 @@ CSS                      1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 09:25:16 UTC
+ Last Updated on 12/12/2026 09:54:25 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect with me
