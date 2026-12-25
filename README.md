@@ -192,43 +192,43 @@ Sunday                   8 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    32 hrs 53 mins      ████████████░░░░░░░░░░░░░   49.84 % 
-Markdown                 16 hrs 13 mins      ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
-Bash                     7 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
-TypeScript               2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
-Python                   2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Other                    28 hrs 26 mins      ███████████████░░░░░░░░░░   58.37 % 
+Markdown                 6 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Bash                     4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+TypeScript               2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Python                   2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
 
 🔥 Editors: 
-VS Code                  32 hrs              ████████████░░░░░░░░░░░░░   48.52 % 
-Claude Code              16 hrs 53 mins      ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
-Chrome                   12 hrs 32 mins      █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
-Slack                    2 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
-OpenCode                 1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+VS Code                  18 hrs 31 mins      ██████████░░░░░░░░░░░░░░░   38.02 % 
+Claude Code              15 hrs 22 mins      ████████░░░░░░░░░░░░░░░░░   31.57 % 
+Chrome                   11 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+Slack                    2 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+OpenCode                 37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 
 💻 Operating System: 
-Mac                      65 hrs 58 mins      █████████████████████████   100.00 % 
+Mac                      48 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 57 hrs 42 mins (87.48%)
+⏱ AI Coding Time: 40 hrs 29 mins (83.1%)
 
-✍️ 11,972 lines written by AI, 1 lines written by hand (99.99% AI-written)
+✍️ 11,433 lines written by AI, 1 lines written by hand (99.99% AI-written)
 
-🔤 67,940,932 Input Tokens, 12,292,848 Output Tokens
+🔤 30,724,255 Input Tokens, 5,260,476 Output Tokens
 
-💵 $11629.68 Estimated AI Cost This Week
+💵 $3829.36 Estimated AI Cost This Week
 
-🧠 110 AI Sessions, 735 AI Prompts
+🧠 53 AI Sessions, 384 AI Prompts
 
-Opus                     13,156 lines        █████████████████████████   100.00 % 
+Opus                     12,617 lines        █████████████████████████   100.00 % 
 Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.99% of written lines came from AI
-📄 Detailed Prompter — average 1,029 characters per prompt
+📄 Detailed Prompter — average 1,043 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
@@ -245,7 +245,7 @@ CSS                      1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 23:13:46 UTC
+ Last Updated on 25/12/2026 23:12:03 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect with me
