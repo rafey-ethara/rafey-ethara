@@ -147,11 +147,11 @@ My principles:
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-666%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-668%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-660%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-666%20hrs%2017%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.23%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.71%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -168,21 +168,21 @@ My principles:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                10 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
-🌆 Daytime                63 commits          █████████████░░░░░░░░░░░░   53.85 % 
-🌃 Evening                43 commits          █████████░░░░░░░░░░░░░░░░   36.75 % 
-🌙 Night                  1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+🌞 Morning                21 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+🌆 Daytime                85 commits          █████████████░░░░░░░░░░░░   53.80 % 
+🌃 Evening                47 commits          ███████░░░░░░░░░░░░░░░░░░   29.75 % 
+🌙 Night                  5 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.16 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   23 commits          █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
-Tuesday                  19 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-Wednesday                27 commits          ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-Thursday                 27 commits          ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-Friday                   16 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
-Saturday                 0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sunday                   5 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+Monday                   25 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+Tuesday                  25 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+Wednesday                37 commits          ██████░░░░░░░░░░░░░░░░░░░   23.42 % 
+Thursday                 37 commits          ██████░░░░░░░░░░░░░░░░░░░   23.42 % 
+Friday                   22 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
+Saturday                 4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+Sunday                   8 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
 ```
 
 
@@ -192,43 +192,44 @@ Sunday                   5 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    15 hrs 55 mins      █████████████████░░░░░░░░   66.03 % 
-Markdown                 7 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   29.81 % 
-TypeScript               25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
-JSON                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-Text                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+Other                    19 hrs 29 mins      ████████████████░░░░░░░░░   64.37 % 
+Markdown                 8 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   27.55 % 
+JavaScript               59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+TypeScript               33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+JSON                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 46 mins      ███████████░░░░░░░░░░░░░░   44.67 % 
-VS Code                  6 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   25.18 % 
-Chrome                   5 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
-Slack                    1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
-OpenCode                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Claude Code              14 hrs 4 mins       ████████████░░░░░░░░░░░░░   46.48 % 
+VS Code                  7 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   25.66 % 
+Chrome                   6 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
+Slack                    1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+OpenCode                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
 
 💻 Operating System: 
-Mac                      24 hrs 6 mins       █████████████████████████   100.00 % 
+Mac                      30 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 51 mins (78.23%)
+⏱ AI Coding Time: 24 hrs 29 mins (80.87%)
 
-✍️ 2,130 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,415 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 15,440,567 Input Tokens, 2,259,897 Output Tokens
+🔤 18,092,113 Input Tokens, 2,834,391 Output Tokens
 
-💵 $1687.17 Estimated AI Cost This Week
+💵 $1845.63 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 224 AI Prompts
+🧠 44 AI Sessions, 326 AI Prompts
 
-Opus                     2,277 lines         █████████████████████████   100.00 % 
+Opus                     3,665 lines         █████████████████████████   100.00 % 
 Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Ember                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 879 characters per prompt
+📄 Detailed Prompter — average 819 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -245,7 +246,7 @@ CSS                      1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 23:58:42 UTC
+ Last Updated on 31/12/2026 23:54:37 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect with me
