@@ -147,9 +147,9 @@ My principles:
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-668%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-669%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-666%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-673%20hrs%2017%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.71%20million%20lines%20of%20code-blue?style=flat)
 
@@ -157,7 +157,7 @@ My principles:
 
 > 📦 39.6 kB Used in GitHub's Storage 
  > 
-> 🏆 136 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -192,46 +192,46 @@ Sunday                   8 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    19 hrs 29 mins      ████████████████░░░░░░░░░   64.37 % 
-Markdown                 8 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   27.55 % 
-JavaScript               59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-TypeScript               33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-JSON                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+Other                    26 hrs 11 mins      █████████████████░░░░░░░░   68.72 % 
+Markdown                 8 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
+JavaScript               1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+TypeScript               49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+JSON                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 4 mins       ████████████░░░░░░░░░░░░░   46.48 % 
-VS Code                  7 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   25.66 % 
-Chrome                   6 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
-Slack                    1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-OpenCode                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+Claude Code              17 hrs 53 mins      ████████████░░░░░░░░░░░░░   46.97 % 
+VS Code                  9 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   26.14 % 
+Chrome                   8 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   22.07 % 
+Slack                    1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
+OpenCode                 27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 💻 Operating System: 
-Mac                      30 hrs 16 mins      █████████████████████████   100.00 % 
+Mac                      38 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 29 mins (80.87%)
+⏱ AI Coding Time: 31 hrs 29 mins (82.64%)
 
-✍️ 3,415 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,449 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 18,092,113 Input Tokens, 2,834,391 Output Tokens
+🔤 25,442,318 Input Tokens, 4,938,112 Output Tokens
 
-💵 $1845.63 Estimated AI Cost This Week
+💵 $3458.90 Estimated AI Cost This Week
 
-🧠 44 AI Sessions, 326 AI Prompts
+🧠 61 AI Sessions, 459 AI Prompts
 
-Opus                     3,665 lines         █████████████████████████   100.00 % 
+Opus                     3,699 lines         █████████████████████████   100.00 % 
 Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Ember                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 819 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+📄 Detailed Prompter — average 733 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 1.51% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -246,7 +246,7 @@ CSS                      1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:54:37 UTC
+ Last Updated on 02/01/2027 00:03:14 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect with me
